@@ -1,0 +1,9 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directories:
+      - "/CSI-GEP"
+      - "/benchmarking/sa_gpu"
+      - "/benchmarking/scvi"
+    schedule:
+      interval: "weekly"
