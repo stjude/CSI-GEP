@@ -41,6 +41,14 @@ An example code of executing the Dockerized CSI-GEP *csigep_submit.bsub* can be 
 
 ## Changelog                                                                  
                                                                                 
+  ### Security updates to Python dependencies (2026-11-23)
+
+  **Changed:** `CSI-GEP/requirements_py.txt` and `CSI-GEP/environment_py.yml` now pin Python 3.12 and patched versions of
+  the Python packages (torch 2.13.0, numpy 1.26.4, scikit-learn 1.5.2, scanpy 1.10.3, anndata 0.10.9), resolving the
+  Dependabot alerts for the old pins (Python 3.7, torch 1.13.1). The torch wheels bundle the CUDA 13.0 runtime and need
+  a recent NVIDIA driver. The tutorial demo recovers all 21 simulated programs with the new environment. The container
+  images are unchanged until rebuilt.
+
   ### Tutorial and conda environments (2026-10-22)
 
   **Added:** an end-to-end [tutorial](TUTORIAL.md) with a simulated example (`tutorial/`), and conda environment
