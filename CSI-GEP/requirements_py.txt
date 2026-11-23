@@ -10,7 +10,7 @@ scipy==1.7.3
 setuptools==59.8.0
 tqdm==4.65.0
 torch==1.13.1
-torchnmf==0.3.4
+torchnmf==0.3.5
 tornado==6.2
 umap-learn==0.5.3
 wheel==0.41.3
