@@ -1,5 +1,8 @@
 # Walkthrough with example data 
-**Dependencies of each method is provided in the seperate requirements.txt files**.
+**Dependencies of each method:** iNMF in `inmf/requirements_R.txt`. The Python pins used for SA-GPU and scVI in the
+paper (torch 1.13.1 and 2.0.1, which have known security vulnerabilities) were removed from this repository and are kept
+in the lab repository: [sa_gpu/requirements_py.txt](https://github.com/geeleherlab/CSI-GEP/blob/ed84b2110bcec900aa06f93b12e5af4b0b8c6249/benchmarking/sa_gpu/requirements_py.txt),
+[scvi/requirements_py.txt](https://github.com/geeleherlab/CSI-GEP/blob/ed84b2110bcec900aa06f93b12e5af4b0b8c6249/benchmarking/scvi/requirements_py.txt).
 ## Prepare count data with only highly variable genes (make sure the count matrix is a sparse matrix)
    ```
    python benchmarking/subset_hvg.py --counts "simulated_data/counts.npz" --num_highvar_genes 2000
